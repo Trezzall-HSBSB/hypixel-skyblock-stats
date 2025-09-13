@@ -1,0 +1,12 @@
+services:
+  hypixel-skyblock-stats:
+    image: ghcr.io/Trezzall-HSBSB/hypixel-skyblock-stats:latest
+    container_name: hypixel-skyblock-stats
+    restart: always
+    environment:
+      API_ID: "0"
+      API_HASH: "123abc"
+      BOT_TOKEN: "0:123abc"
+      HYPIXEL_TOKEN: "123abc"
+    volumes:
+      - ./bot.session:/app/bot.session
